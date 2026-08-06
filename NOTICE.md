@@ -1,6 +1,6 @@
-# Somtoday2MicrosoftSDS notice
+# Somtoday2MicrosoftSDSBlob notice
 
-Somtoday2MicrosoftSDS exports data obtained through Somtoday Connect to CSV files for Microsoft School Data Sync.
+Somtoday2MicrosoftSDSBlob exports data obtained through Somtoday Connect to CSV files for Microsoft School Data Sync.
 
 Copyright (C) 2026 Dwayne Selsig
 
@@ -10,7 +10,7 @@ This program is free software: you can redistribute it and/or modify it under th
 
 This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See [LICENSE](LICENSE) for the complete license.
 
-The Corresponding Source for official releases is available at <https://github.com/Essella/Somtoday2MicrosoftSDS>.
+The Corresponding Source for official releases is available at <https://github.com/Essella/Somtoday2MicrosoftSDSBlob>.
 
 Somtoday and Microsoft School Data Sync are names of their respective owners. This project is independent and is not endorsed by Topicus or Microsoft.
 

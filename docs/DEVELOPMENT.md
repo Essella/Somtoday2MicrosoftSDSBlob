@@ -9,9 +9,9 @@
 Install the .NET 10 SDK. Copy the ignored Development example and store the Somtoday secret with [.NET User Secrets](https://learn.microsoft.com/en-us/aspnet/core/security/app-secrets?view=aspnetcore-10.0):
 
 ```powershell
-Set-Location Somtoday2MicrosoftSDS
+Set-Location Somtoday2MicrosoftSDSBlob
 Copy-Item appsettings.Development.example.json appsettings.Development.json
-dotnet user-secrets set --project Somtoday2MicrosoftSDS.csproj 'Somtoday:ClientSecret' '<secret>'
+dotnet user-secrets set --project Somtoday2MicrosoftSDSBlob.csproj 'Somtoday:ClientSecret' '<secret>'
 $env:DOTNET_ENVIRONMENT = 'Development'
 dotnet run
 ```
@@ -23,9 +23,9 @@ The example uses `UseDevelopmentStorage=true` for Azurite. Start Azurite or plac
 ## Build and test
 
 ```powershell
-dotnet restore Somtoday2MicrosoftSDS.sln
-dotnet test Somtoday2MicrosoftSDS.sln --configuration Release
-dotnet publish Somtoday2MicrosoftSDS/Somtoday2MicrosoftSDS.csproj --configuration Release --runtime linux-x64 --self-contained false
+dotnet restore Somtoday2MicrosoftSDSBlob.sln
+dotnet test Somtoday2MicrosoftSDSBlob.sln --configuration Release
+dotnet publish Somtoday2MicrosoftSDSBlob/Somtoday2MicrosoftSDSBlob.csproj --configuration Release --runtime linux-x64 --self-contained false
 ```
 
 ### Live Somtoday OpenAPI integration tests
@@ -58,7 +58,7 @@ If Azure CLI with Bicep is installed:
 az bicep version
 az bicep build --file infra/main.bicep --outfile infra/azuredeploy.json
 # Set SOMTODAY_CLIENT_SECRET to a locally supplied value before compiling the parameter file.
-az bicep build-params --file infra/main.example.bicepparam --outfile "$env:TEMP/somtoday2microsoftsds.parameters.json"
+az bicep build-params --file infra/main.example.bicepparam --outfile "$env:TEMP/somtoday2microsoftsdsblob.parameters.json"
 ```
 
 `infra/main.bicep` is authoritative. Do not edit `infra/azuredeploy.json` manually.
@@ -83,14 +83,14 @@ wslc version
 WSL Containers is currently a public preview and builds for the native host architecture. Use `-ExpectedArchitecture` when needed. If unavailable, update WSL with `wsl --update --pre-release` or use Docker:
 
 ```powershell
-docker build --tag somtoday2microsoftsds:local .
+docker build --tag somtoday2microsoftsdsblob:local .
 ```
 
 The release workflow's Ubuntu runner performs the current `linux/amd64` image build. A native-architecture local smoke test does not replace that release check.
 
 ## Generated Somtoday client
 
-Do not change `Somtoday2MicrosoftSDS/OpenAPIs/openapi.json` or generated `openapi.cs` without explicit scope. Record the source, specification version, and generation tool/version. Never hand-edit generated output when regeneration is available.
+Do not change `Somtoday2MicrosoftSDSBlob/OpenAPIs/openapi.json` or generated `openapi.cs` without explicit scope. Record the source, specification version, and generation tool/version. Never hand-edit generated output when regeneration is available.
 
 ## Change validation
 

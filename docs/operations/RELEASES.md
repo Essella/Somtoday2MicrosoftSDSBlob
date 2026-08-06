@@ -5,7 +5,7 @@
 The supported release artifact is:
 
 ```text
-ghcr.io/essella/somtoday2microsoftsds:VERSION
+ghcr.io/essella/somtoday2microsoftsdsblob:VERSION
 ```
 
 The current container workflow targets `linux/amd64`, requests an SBOM attestation, and creates a build-provenance attestation. A Windows application archive is not supported.
@@ -25,13 +25,13 @@ Local builds default to `0.0.0.0`. Pin production to a release tag or digest rat
 After the first release:
 
 1. Set the GHCR package to **Public** in [GitHub Packages](https://docs.github.com/en/packages/learn-github-packages/introduction-to-github-packages).
-2. Rename the repository to `Somtoday2MicrosoftSDS` if still required.
+2. Rename the repository to `Somtoday2MicrosoftSDSBlob` if still required.
 3. Configure branch rulesets, required CI, CodeQL, secret scanning, and push protection.
 
 Pull the public image with:
 
 ```powershell
-docker pull ghcr.io/essella/somtoday2microsoftsds:latest
+docker pull ghcr.io/essella/somtoday2microsoftsdsblob:latest
 ```
 
 The image runs as non-root user `1654`. Azure needs no registry credentials after the package is public.

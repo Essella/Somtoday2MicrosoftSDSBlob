@@ -1,10 +1,10 @@
-# Somtoday2MicrosoftSDS
+# Somtoday2MicrosoftSDSBlob
 
-Somtoday2MicrosoftSDS is een eenmalig uitgevoerde .NET 10-batchapplicatie die actuele gegevens uit [Somtoday Connect](https://som.today/partnerprogramma/) omzet naar CSV-datasets voor [Microsoft School Data Sync](https://learn.microsoft.com/en-us/schooldatasync/data-ingestion-with-sds-v2.1-csv) (SDS) V1 en V2.1 en deze publiceert in Azure Blob Storage.
+Somtoday2MicrosoftSDSBlob is een eenmalig uitgevoerde .NET 10-batchapplicatie die actuele gegevens uit [Somtoday Connect](https://som.today/partnerprogramma/) omzet naar CSV-datasets voor [Microsoft School Data Sync](https://learn.microsoft.com/en-us/schooldatasync/data-ingestion-with-sds-v2.1-csv) (SDS) V1 en V2.1 en deze publiceert in Azure Blob Storage.
 
 De enige ondersteunde productievorm is een geplande Azure Container Apps Job. De bedoelde beheerders zijn schoolbeheerders en Azure-partners die namens scholen werken. Lokaal uitvoeren is alleen bedoeld voor ontwikkeling en tests; er is geen ondersteunde Windows-executable.
 
-[![Deploy to Azure](https://aka.ms/deploytoazurebutton)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FEssella%2FSomtoday2MicrosoftSDS%2Fmain%2Finfra%2Fazuredeploy.json)
+[![Deploy to Azure](https://aka.ms/deploytoazurebutton)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FEssella%2FSomtoday2MicrosoftSDSBlob%2Fmain%2Finfra%2Fazuredeploy.json)
 
 ## Begin hier
 
@@ -90,7 +90,7 @@ Azure Blob Storage als SFTP-server is hier geen geschikt alternatief. De [SFTP-S
 Het publieke image is:
 
 ```text
-ghcr.io/essella/somtoday2microsoftsds:VERSIE
+ghcr.io/essella/somtoday2microsoftsdsblob:VERSIE
 ```
 
 Het ondersteunde image is `linux/amd64`, draait als non-root gebruiker `1654` en bevat bij releases een SBOM en build-provenance. Zie de [releasehandleiding](docs/operations/RELEASES.md) voor versiebeleid en eerste-releasebeheer.
@@ -103,4 +103,4 @@ Sla nooit secrets of productiegegevens op in tracked configuratiebestanden. Azur
 
 ## Licentie en herkomst
 
-Somtoday2MicrosoftSDS is beschikbaar onder [GNU AGPL v3 of later](LICENSE). Zie [NOTICE.md](NOTICE.md) en [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). Het project is afgeleid van [SomtodayOpenAPI2MicrosoftSchoolDataSync](https://github.com/Essella/SomtodayOpenAPI2MicrosoftSchoolDataSync).
+Somtoday2MicrosoftSDSBlob is beschikbaar onder [GNU AGPL v3 of later](LICENSE). Zie [NOTICE.md](NOTICE.md) en [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). Het project is afgeleid van [SomtodayOpenAPI2MicrosoftSchoolDataSync](https://github.com/Essella/SomtodayOpenAPI2MicrosoftSchoolDataSync).

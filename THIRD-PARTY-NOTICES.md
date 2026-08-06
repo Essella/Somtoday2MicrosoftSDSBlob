@@ -1,6 +1,6 @@
 # Third-party notices
 
-Somtoday2MicrosoftSDS incorporates the following direct runtime dependencies. Version numbers reflect the project file. The current release workflow requests a digest-specific SBOM attestation for the container image. The source-of-truth relationship between build inputs, that SBOM, and licensing information is defined by the [dependency inventory authority policy](docs/operations/RELEASES.md#dependency-inventory-authority).
+Somtoday2MicrosoftSDSBlob incorporates the following direct runtime dependencies. Version numbers reflect the project file. The current release workflow requests a digest-specific SBOM attestation for the container image. The source-of-truth relationship between build inputs, that SBOM, and licensing information is defined by the [dependency inventory authority policy](docs/operations/RELEASES.md#dependency-inventory-authority).
 
 | Component | Version | License | Copyright / project |
 |---|---:|---|---|

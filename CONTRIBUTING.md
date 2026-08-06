@@ -1,6 +1,6 @@
 # Contributing
 
-Thank you for contributing to Somtoday2MicrosoftSDS.
+Thank you for contributing to Somtoday2MicrosoftSDSBlob.
 
 ## Start with the documentation route
 

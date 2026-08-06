@@ -20,7 +20,7 @@
     },
     "imageReference": {
       "type": "string",
-      "defaultValue": "ghcr.io/essella/somtoday2microsoftsds:latest",
+      "defaultValue": "ghcr.io/essella/somtoday2microsoftsdsblob:latest",
       "metadata": {
         "description": "Containerimage uit GHCR, inclusief release-tag of digest. Gebruik in productie bij voorkeur een vaste tag of digest; standaard: latest."
       }
@@ -193,7 +193,7 @@
     "logAnalyticsName": "[format('{0}-logs', variables('normalizedPrefix'))]",
     "environmentName": "[format('{0}-env', variables('normalizedPrefix'))]",
     "jobName": "[format('{0}-job', variables('normalizedPrefix'))]",
-    "containerName": "somtoday2microsoftsds",
+    "containerName": "somtoday2microsoftsdsblob",
     "missingSomtodayClientSecretMarker": "__SOMTODAY_CLIENT_SECRET_REQUIRED__",
     "validatedSomtodayClientSecret": "[if(equals(parameters('somtodayClientSecret'), variables('missingSomtodayClientSecretMarker')), fail('somtodayClientSecret must be supplied with a non-empty value.'), parameters('somtodayClientSecret'))]",
     "slashNormalizedOutputFolder": "[replace(trim(parameters('outputFolder')), '\\', '/')]",

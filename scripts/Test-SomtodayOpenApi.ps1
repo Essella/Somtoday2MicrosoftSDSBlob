@@ -47,7 +47,7 @@ try {
 
     Push-Location $repositoryRoot
     try {
-        & dotnet test Somtoday2MicrosoftSDS.Tests/Somtoday2MicrosoftSDS.Tests.csproj `
+        & dotnet test Somtoday2MicrosoftSDSBlob.Tests/Somtoday2MicrosoftSDSBlob.Tests.csproj `
             --configuration Release `
             --logger 'console;verbosity=detailed' `
             --filter 'Category=SomtodayIntegration'

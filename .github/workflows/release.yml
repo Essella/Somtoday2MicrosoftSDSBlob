@@ -1,4 +1,4 @@
-name: Release Somtoday2MicrosoftSDS
+name: Release Somtoday2MicrosoftSDSBlob
 
 on:
   release:
@@ -57,11 +57,11 @@ jobs:
           dotnet-version: 10.0.x
 
       - name: Restore dependencies
-        run: dotnet restore Somtoday2MicrosoftSDS.sln
+        run: dotnet restore Somtoday2MicrosoftSDSBlob.sln
 
       - name: Test release build
         run: >-
-          dotnet test Somtoday2MicrosoftSDS.sln
+          dotnet test Somtoday2MicrosoftSDSBlob.sln
           --configuration Release
           --no-restore
           -p:Version=${{ needs.version.outputs.version }}
@@ -80,7 +80,7 @@ jobs:
       attestations: write
       id-token: write
     env:
-      IMAGE_NAME: ghcr.io/essella/somtoday2microsoftsds
+      IMAGE_NAME: ghcr.io/essella/somtoday2microsoftsdsblob
 
     steps:
       - name: Checkout release tag
@@ -106,7 +106,7 @@ jobs:
             type=sha,format=short
             type=raw,value=latest
           labels: |
-            org.opencontainers.image.source=https://github.com/Essella/Somtoday2MicrosoftSDS
+            org.opencontainers.image.source=https://github.com/Essella/Somtoday2MicrosoftSDSBlob
             org.opencontainers.image.licenses=AGPL-3.0-or-later
 
       - name: Build and push image

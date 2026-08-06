@@ -1,7 +1,7 @@
 using './main.bicep'
 
 param namePrefix = 'somtodaysds'
-param imageReference = 'ghcr.io/essella/somtoday2microsoftsds:latest'
+param imageReference = 'ghcr.io/essella/somtoday2microsoftsdsblob:latest'
 param cronExpression = '0 3,15 * * *'
 param schoolUuids = [
   '11111111-1111-1111-1111-111111111111'

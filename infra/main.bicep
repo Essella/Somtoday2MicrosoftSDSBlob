@@ -6,7 +6,7 @@ targetScope = 'resourceGroup'
 param namePrefix string = 'somtodaysds'
 
 @description('Containerimage uit GHCR, inclusief release-tag of digest. Gebruik in productie bij voorkeur een vaste tag of digest; standaard: latest.')
-param imageReference string = 'ghcr.io/essella/somtoday2microsoftsds:latest'
+param imageReference string = 'ghcr.io/essella/somtoday2microsoftsdsblob:latest'
 
 @description('Cron-schema in UTC voor de Job. Standaard: dagelijks om 03:00 en 15:00 UTC (0 3,15 * * *). Dat betekent 04:00 en 16:00 in Nederland (CET/CEST).')
 param cronExpression string = '0 3,15 * * *'
@@ -83,7 +83,7 @@ var storageAccountName = take('sds${replace(normalizedPrefix, '-', '')}${uniqueS
 var logAnalyticsName = '${normalizedPrefix}-logs'
 var environmentName = '${normalizedPrefix}-env'
 var jobName = '${normalizedPrefix}-job'
-var containerName = 'somtoday2microsoftsds'
+var containerName = 'somtoday2microsoftsdsblob'
 var missingSomtodayClientSecretMarker = '__SOMTODAY_CLIENT_SECRET_REQUIRED__'
 var validatedSomtodayClientSecret = somtodayClientSecret == missingSomtodayClientSecretMarker
   ? fail('somtodayClientSecret must be supplied with a non-empty value.')

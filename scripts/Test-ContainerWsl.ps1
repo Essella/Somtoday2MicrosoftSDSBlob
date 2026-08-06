@@ -1,6 +1,6 @@
 [CmdletBinding()]
 param(
-    [string]$Image = 'somtoday2microsoftsds:wslc-test',
+    [string]$Image = 'somtoday2microsoftsdsblob:wslc-test',
     [ValidatePattern('^\d+\.\d+\.\d+\.\d+$')]
     [string]$Version = '0.0.0.0',
     [string]$Revision,
@@ -142,7 +142,7 @@ try {
     Assert-Contains -Text $inspectText -Expected $Version -Description 'OCI-versiewaarde'
     Assert-Contains -Text $inspectText -Expected 'org.opencontainers.image.revision' -Description 'OCI-revisielabel'
     Assert-Contains -Text $inspectText -Expected $Revision -Description 'OCI-revisiewaarde'
-    Assert-Contains -Text $inspectText -Expected 'https://github.com/Essella/Somtoday2MicrosoftSDS' -Description 'OCI-bronlabel'
+    Assert-Contains -Text $inspectText -Expected 'https://github.com/Essella/Somtoday2MicrosoftSDSBlob' -Description 'OCI-bronlabel'
 
     Write-Host 'Linux-platform, native architectuur en non-root gebruiker controleren'
     $kernel = (Invoke-Wslc -Arguments @('run', '--rm', '--entrypoint', '/bin/uname', $Image, '-s') -CaptureOutput | Out-String).Trim()
@@ -178,7 +178,7 @@ try {
     }
 
     Write-Host 'SIGTERM-cancellation tijdens een Blob-request controleren'
-    $containerName = "somtoday2microsoftsds-sigterm-$([Guid]::NewGuid().ToString('N').Substring(0, 12))"
+    $containerName = "somtoday2microsoftsdsblob-sigterm-$([Guid]::NewGuid().ToString('N').Substring(0, 12))"
     $cancellationSecretMarker = "wslc-cancellation-secret-$([Guid]::NewGuid().ToString('N'))"
     try {
         Invoke-Wslc -Arguments @(

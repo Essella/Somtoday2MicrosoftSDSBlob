@@ -9,11 +9,11 @@ ARG BUILD_CONFIGURATION
 ARG VERSION
 WORKDIR /src
 
-COPY ["Somtoday2MicrosoftSDS/Somtoday2MicrosoftSDS.csproj", "Somtoday2MicrosoftSDS/"]
-RUN dotnet restore "Somtoday2MicrosoftSDS/Somtoday2MicrosoftSDS.csproj"
+COPY ["Somtoday2MicrosoftSDSBlob/Somtoday2MicrosoftSDSBlob.csproj", "Somtoday2MicrosoftSDSBlob/"]
+RUN dotnet restore "Somtoday2MicrosoftSDSBlob/Somtoday2MicrosoftSDSBlob.csproj"
 
 COPY . .
-RUN dotnet publish "Somtoday2MicrosoftSDS/Somtoday2MicrosoftSDS.csproj" \
+RUN dotnet publish "Somtoday2MicrosoftSDSBlob/Somtoday2MicrosoftSDSBlob.csproj" \
     --configuration "$BUILD_CONFIGURATION" \
     --no-restore \
     --output /app/publish \
@@ -28,11 +28,11 @@ FROM mcr.microsoft.com/dotnet/runtime:10.0 AS final
 ARG VERSION
 ARG REVISION
 
-LABEL org.opencontainers.image.title="Somtoday2MicrosoftSDS" \
+LABEL org.opencontainers.image.title="Somtoday2MicrosoftSDSBlob" \
       org.opencontainers.image.description="Somtoday Connect to Microsoft School Data Sync CSV exporter" \
-      org.opencontainers.image.source="https://github.com/Essella/Somtoday2MicrosoftSDS" \
-      org.opencontainers.image.url="https://github.com/Essella/Somtoday2MicrosoftSDS" \
-      org.opencontainers.image.documentation="https://github.com/Essella/Somtoday2MicrosoftSDS#readme" \
+      org.opencontainers.image.source="https://github.com/Essella/Somtoday2MicrosoftSDSBlob" \
+      org.opencontainers.image.url="https://github.com/Essella/Somtoday2MicrosoftSDSBlob" \
+      org.opencontainers.image.documentation="https://github.com/Essella/Somtoday2MicrosoftSDSBlob#readme" \
       org.opencontainers.image.licenses="AGPL-3.0-or-later" \
       org.opencontainers.image.version="$VERSION" \
       org.opencontainers.image.revision="$REVISION"
@@ -43,4 +43,4 @@ COPY LICENSE /licenses/LICENSE
 COPY THIRD-PARTY-NOTICES.md /licenses/THIRD-PARTY-NOTICES.md
 
 USER 1654
-ENTRYPOINT ["dotnet", "Somtoday2MicrosoftSDS.dll"]
+ENTRYPOINT ["dotnet", "Somtoday2MicrosoftSDSBlob.dll"]

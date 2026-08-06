@@ -91,7 +91,7 @@ Start and inspect a run:
 ```powershell
 az containerapp job start --name somtodaysds-job --resource-group rg-somtoday-sds
 az containerapp job execution list --name somtodaysds-job --resource-group rg-somtoday-sds --output table
-az containerapp job logs show --name somtodaysds-job --resource-group rg-somtoday-sds --container somtoday2microsoftsds --follow --tail 100
+az containerapp job logs show --name somtodaysds-job --resource-group rg-somtoday-sds --container somtoday2microsoftsdsblob --follow --tail 100
 ```
 
 Remove the shell value when the deployment is complete:

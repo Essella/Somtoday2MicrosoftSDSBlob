@@ -31,7 +31,7 @@ Focused documents apply a label to an entire section where possible instead of r
 
 ## Purpose and scope
 
-Somtoday2MicrosoftSDS is a one-shot .NET 10 batch application. A run authenticates to one or more configured Somtoday institutions, downloads current school-year data for selected locations, converts it to Microsoft School Data Sync (SDS) V1 and V2.1 CSV datasets, publishes the datasets to Azure Blob Storage, and exits.
+Somtoday2MicrosoftSDSBlob is a one-shot .NET 10 batch application. A run authenticates to one or more configured Somtoday institutions, downloads current school-year data for selected locations, converts it to Microsoft School Data Sync (SDS) V1 and V2.1 CSV datasets, publishes the datasets to Azure Blob Storage, and exits.
 
 The only supported production deployment is a scheduled Azure Container Apps Job. Intended operators are school administrators and Azure partners acting for schools. Local execution is supported for development and testing.
 

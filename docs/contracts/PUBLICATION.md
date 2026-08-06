@@ -60,7 +60,7 @@ Each mandatory SDS-version dataset from the table is a separate, failure-isolate
 
 1. Generate its complete CSV set successfully in memory.
 2. Assign the same metadata to every file:
-   - `syncidproducer=Somtoday2MicrosoftSDS`
+   - `syncidproducer=Somtoday2MicrosoftSDSBlob`
    - `syncidrunutc=<the job's UTC ISO-8601 run timestamp>`
    - `syncidsdsversion=v1|v2`
    - `syncidguardians=true|false`

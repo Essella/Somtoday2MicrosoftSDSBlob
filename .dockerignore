@@ -5,7 +5,7 @@
 **/obj
 artifacts
 infra
-Somtoday2MicrosoftSDS.Tests
+Somtoday2MicrosoftSDSBlob.Tests
 **/appsettings.Development.json
 *.user
 *.suo
