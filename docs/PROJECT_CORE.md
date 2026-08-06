@@ -88,3 +88,5 @@ Always read this core. Then read only the documents selected by this matrix.
 - Add or update a stable deviation ID when implementation and confirmed intent differ; do not duplicate its current-behavior description elsewhere.
 - Update operator-facing documentation only for configuration, deployment, release, usage, or other externally visible changes.
 - Keep `README.md` in Dutch. All other repository documentation and contributor instructions are written in English.
+- In normative text, interpret RFC 2119 key words using RFC 8174 semantics (only when the words are in all capitals).
+- Prefer ASD-STE100 Simplified Technical English for technical and contributor documentation where practical.
